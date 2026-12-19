@@ -1,0 +1,26 @@
+void main() {
+  // 1. Можно пойти гулять
+  bool goodWeather = true;
+  bool freeTime = true;
+  print(goodWeather && freeTime);
+
+  // 2. Нужно взять зонтик
+  bool rain = true;
+  bool snow = false;
+  print(rain || snow);
+
+  // 3. Телефон разряжен
+  bool charged = false;
+  print(!charged);
+
+  // 4. Можно купить товар
+  int money = 500;
+  int price = 300;
+  bool available = true;
+  print(money >= price && available);
+
+  // 5. Можно отдохнуть
+  bool homeworkDone = true;
+  bool busy = false;
+  print(homeworkDone && !busy);
+}
